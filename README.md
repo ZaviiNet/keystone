@@ -77,6 +77,8 @@ docker compose up -d
 
 Then adopt Keystone in **UniFi Protect → UniFi Devices** and [turn on each feature](https://keystone.armstr.ng/docs/after-adoption/) in Keystone and in Protect.
 
+Older NVIDIA GPUs are supported too: Pascal (GTX 10, Tesla P100) and Volta need a legacy CUDA 12.8 build of the image or installer — see the [NVIDIA page](https://keystone.armstr.ng/docs/hardware/nvidia/#older-gpus).
+
 ## Documentation
 
 The full documentation is at **[keystone.armstr.ng/docs](https://keystone.armstr.ng/docs/)**. Ask it questions with **Ask AI**, or give your AI tools [llms.txt](https://keystone.armstr.ng/docs/llms.txt): every page is also available as Markdown.
