@@ -84,7 +84,7 @@ For native CUDA installs and upgrades, use the installer from `main`. It selects
 
 - On Linux x86-64 or ARM64, set `KEYSTONE_ACCEL=cuda` to install the same pinned CUDA packages as the Docker images.
 - On Linux x86-64 with a Pascal or Volta GPU, add `KEYSTONE_CUDA_LEGACY=1` for the [legacy CUDA 12.8 stack](#older-gpus).
-- This requires a CUDA 13.0-compatible NVIDIA driver and GPU access for the `keystone` service user.
+- This requires a CUDA 13.0-compatible NVIDIA driver (or 525.60.13 or newer for the legacy build) and GPU access for the `keystone` service user.
 - The installer sets the service's library path and selects CUDA in new configurations.
 - When switching an existing installation, set `provider: cuda` under `acceleration` in `/etc/keystone/config.yaml` and restart the service.
 
